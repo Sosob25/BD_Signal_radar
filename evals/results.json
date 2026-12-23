@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "model": "opencode/big-pickle",
+    "examples_run": 15,
+    "model_errors": 15,
+    "exact_accuracy": null,
+    "binary_accuracy": null,
+    "noise_false_positive_rate": null,
+    "missed_signal_rate": null,
+    "duration_seconds": 0.3
+  },
+  "results": [
+    {
+      "company": "Stripe",
+      "headline": "Stripe is hiring 40 engineers for a new AI fraud detection team",
+      "expected": "hiring",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Notion",
+      "headline": "Notion raises $200 million in new funding round to expand enterprise AI",
+      "expected": "funding",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Freshworks",
+      "headline": "Freshworks appoints new Chief Revenue Officer to lead global sales",
+      "expected": "leadership",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Razorpay",
+      "headline": "Razorpay launches AI-powered payment reconciliation platform for enterprises",
+      "expected": "product",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Zoho",
+      "headline": "Zoho opens new regional headquarters in Singapore to grow its Asia business",
+      "expected": "expansion",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Stripe",
+      "headline": "Stripe names new Chief Technology Officer",
+      "expected": "leadership",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Notion",
+      "headline": "Notion doubles its enterprise sales team as it moves upmarket",
+      "expected": "hiring",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Freshworks",
+      "headline": "Freshworks announces $150 million investment round led by a growth fund",
+      "expected": "funding",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Razorpay",
+      "headline": "Razorpay acquires a cross-border payments startup to enter Middle East markets",
+      "expected": "expansion",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Zoho",
+      "headline": "Zoho unveils new generative AI assistant across its business suite",
+      "expected": "product",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Stripe",
+      "headline": "Stripe wins best workplace culture award",
+      "expected": "noise",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Notion",
+      "headline": "Notion updates its mobile app icons",
+      "expected": "noise",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Freshworks",
+      "headline": "Freshworks CEO speaks at an industry panel about customer service trends",
+      "expected": "noise",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Zoho",
+      "headline": "Zoho celebrates its company anniversary with an employee event",
+      "expected": "noise",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    },
+    {
+      "company": "Razorpay",
+      "headline": "Razorpay sponsors a local cricket tournament",
+      "expected": "noise",
+      "predicted": "noise",
+      "strength": 1,
+      "errored": true,
+      "correct": false
+    }
+  ]
+}

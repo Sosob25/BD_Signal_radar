@@ -1,0 +1,77 @@
+[
+  {
+    "company": "Stripe",
+    "headline": "Stripe is hiring 40 engineers for a new AI fraud detection team",
+    "expected": "hiring"
+  },
+  {
+    "company": "Notion",
+    "headline": "Notion raises $200 million in new funding round to expand enterprise AI",
+    "expected": "funding"
+  },
+  {
+    "company": "Freshworks",
+    "headline": "Freshworks appoints new Chief Revenue Officer to lead global sales",
+    "expected": "leadership"
+  },
+  {
+    "company": "Razorpay",
+    "headline": "Razorpay launches AI-powered payment reconciliation platform for enterprises",
+    "expected": "product"
+  },
+  {
+    "company": "Zoho",
+    "headline": "Zoho opens new regional headquarters in Singapore to grow its Asia business",
+    "expected": "expansion"
+  },
+  {
+    "company": "Stripe",
+    "headline": "Stripe names new Chief Technology Officer",
+    "expected": "leadership"
+  },
+  {
+    "company": "Notion",
+    "headline": "Notion doubles its enterprise sales team as it moves upmarket",
+    "expected": "hiring"
+  },
+  {
+    "company": "Freshworks",
+    "headline": "Freshworks announces $150 million investment round led by a growth fund",
+    "expected": "funding"
+  },
+  {
+    "company": "Razorpay",
+    "headline": "Razorpay acquires a cross-border payments startup to enter Middle East markets",
+    "expected": "expansion"
+  },
+  {
+    "company": "Zoho",
+    "headline": "Zoho unveils new generative AI assistant across its business suite",
+    "expected": "product"
+  },
+  {
+    "company": "Stripe",
+    "headline": "Stripe wins best workplace culture award",
+    "expected": "noise"
+  },
+  {
+    "company": "Notion",
+    "headline": "Notion updates its mobile app icons",
+    "expected": "noise"
+  },
+  {
+    "company": "Freshworks",
+    "headline": "Freshworks CEO speaks at an industry panel about customer service trends",
+    "expected": "noise"
+  },
+  {
+    "company": "Zoho",
+    "headline": "Zoho celebrates its company anniversary with an employee event",
+    "expected": "noise"
+  },
+  {
+    "company": "Razorpay",
+    "headline": "Razorpay sponsors a local cricket tournament",
+    "expected": "noise"
+  }
+]

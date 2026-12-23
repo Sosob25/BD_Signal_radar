@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+logs/*.jsonl
+outbox/pending.json
+.DS_Store
+outbox/latest_brief.md
+outbox/approval.json
+bd_signal_agent.py
+sample_output.md
